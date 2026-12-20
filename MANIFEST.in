@@ -1,0 +1,4 @@
+graft tests
+include README.md
+include LICENSE
+include .gitignore
