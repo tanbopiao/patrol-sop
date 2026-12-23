@@ -1,0 +1,13 @@
+# patrol-sop
+
+> patrol-sop 收编自官网白皮书《巡检报告自动化 SOP》（火斗云智AIOS 自产），理念归属原作者。
+
+## 产品
+
+- patrol-sop: 巡检报告自动化算子包：四域巡检（服务/资源/真值/账本）→ 三级阈值分级 → JSON+HTML 双格式报告 → 归档 → 异常阻塞表，纯标准库。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现

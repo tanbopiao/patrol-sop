@@ -38,6 +38,15 @@ EOF
 patrol-sop run --config patrol.json --outdir ./reports
 ```
 
+## Agent 一键接入
+
+```bash
+pip install patrol-sop
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 与 deploykit-guardian 的边界
 
 [deploykit-guardian](https://github.com/tanbopiao/deploykit-guardian) 管**部署后守护**（心跳、基线指纹、伴随服务自愈）；本包管**定时巡检报告**（四域规则检查 → 分级 → 双格式报告归档）。两者互补不重叠。
